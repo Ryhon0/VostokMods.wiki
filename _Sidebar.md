@@ -3,3 +3,4 @@
 * [Creating a mod](Creating-a-Mod)  
    * [Replacing Assets and Resources](Replacing-Assets-and-Resources)  
    * [Autoload Scripts](Autoload-Scripts)
+   * [Overriding Classes](Overriding-Classes)
