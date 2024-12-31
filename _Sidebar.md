@@ -1,4 +1,5 @@
 [Home](Home)  
 [Decompiling the game](Decompiling)  
 [Creating a mod](Creating-a-Mod)  
-[Testing the mod]()  
+* [Replacing Assets and Resources](Replacing-Assets-and-Resources)
+* [Autoload Scripts](Autoload-Scripts)
