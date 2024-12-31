@@ -12,3 +12,5 @@ extends Node
 func _ready():
    print("Hello, World!")
 ```
+
+To modify the functionality of existing scripts, see [Overriding Classes](Overriding-Classes)
