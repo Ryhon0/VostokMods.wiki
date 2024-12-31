@@ -18,5 +18,5 @@ Loading mod "Human-readable mod name" (internal-mod-id 0.0.01)
 ```
 
 To add functionality to your mod, see these pages:
-* [Replacing assets and resources]()
+* [Replacing assets and resources](Replacing-Assets-and-Resources)
 * [Autoload scripts]()
