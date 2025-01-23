@@ -1,6 +1,7 @@
 `mod.txt` is used to store information about the mod like it's name, ID and version.  
 Because it's a [ConfigFile](https://docs.godotengine.org/en/stable/classes/class_configfile.html), it can also store any arbitrary piece of information.  
 For this information to be useful, it needs to be stored in a standardized way.  
+Mods can read other mods' configs using the [ModLoader](https://github.com/Ryhon0/VostokMods/blob/master/Injector/ModLoader/ModLoader.gd) class located in `/root/ModLoader`.  
 Below is a non-exhaustive list of standards.  
 
 # VostokMods
