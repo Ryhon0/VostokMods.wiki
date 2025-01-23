@@ -15,7 +15,7 @@ version="0.0.1"       ; Recommended to be in the SemVer format
 ## Autoloads
 A list of scripts or scenes extending `Node` to be loaded when this mod gets loaded.  
 The node gets added to `/root/` with the name being it's key.  
-```
+```ini
 [autoload]
 MyModMain="res://MyMod/Main.gd"
 ```
