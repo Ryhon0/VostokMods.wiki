@@ -1,6 +1,8 @@
 `mod.txt` is used to store information about the mod like it's name, ID and version.  
 Because it's a [ConfigFile](https://docs.godotengine.org/en/stable/classes/class_configfile.html), it can also store any arbitrary piece of information.  
-For this information to be useful, it needs to be stored in a standardized way. Below is a non-exhaustive list of standards.  
+For this information to be useful, it needs to be stored in a standardized way.  
+Below is a non-exhaustive list of standards.  
+
 # VostokMods
 ## Core
 The bare minimum needed for a mod to function
