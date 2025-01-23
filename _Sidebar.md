@@ -5,3 +5,4 @@
    * [Autoload Scripts](Autoload-Scripts)
    * [Overriding Classes](Overriding-Classes)
    * [Publishing your mod and updates](Publishing-your-mod-and-updates)
+* [mod.txt Standards](mod.txt-Standards)
