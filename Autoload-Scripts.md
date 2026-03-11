@@ -14,4 +14,10 @@ func _ready():
    print("Hello, World!")
 ```
 
+As of 0.5.0, mod defined autoloads may be created before the autoloads included in base game by adding a `!` symbol to the start of the path, e.g.
+```toml
+[autoload]
+MyModMain="!res://MyMod/Main.gd"
+```
+
 To modify the functionality of existing scripts, see [Overriding Classes](Overriding-Classes)
